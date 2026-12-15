@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "daas-graphql-json-export"
+version = "0.1.0"
+description = "Export paged Textura DaaS GraphQL results to JSON Lines."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE.txt" }
+authors = [
+  { name = "Oracle and/or its affiliates" },
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "License :: OSI Approved :: Universal Permissive License (UPL)",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.14",
+]
+dependencies = [
+  "certifi>=2026.10.23",
+  "charset-normalizer>=3.5.1",
+  "idna>=3.19",
+  "requests>=2.34.2",
+  "urllib3>=2.7.0",
+]
+
+[project.scripts]
+daas-graphql-json-export = "daas_graphql_json_export:main"
+
+[tool.setuptools]
+py-modules = ["daas_graphql_json_export"]
+
+[tool.setuptools.data-files]
+"" = ["LICENSE.txt", "THIRD_PARTY_LICENSES.txt"]

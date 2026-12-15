@@ -1,0 +1,33 @@
+query SupplierTrackingContractorValue {
+    supplierTrackingContractorValue(
+        organizationID: 0000
+        offset: 0
+        next: 1000
+        isDeleted: false
+    ) {
+        id
+        supplierTrackingValue
+        dateCreated
+        dateModified
+        isDeleted
+        manualContract {
+            id
+        }
+        documents {
+            id
+            name
+            startDate
+            endDate
+            certifyingAgency
+            certificateNumber
+            approvedDate
+            approvedBy {
+                firstName
+                lastName
+            }
+        }
+        organization {
+            texturaCustomerNumber
+        }
+    }
+}

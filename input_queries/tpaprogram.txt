@@ -1,0 +1,34 @@
+query TpaProgram {
+    tpaProgram(organizationID: 0000, offset: 0, next: 1000) {
+        id
+        dateCreated
+        name
+        displayName
+        currency
+        subcontractorFee
+        maturityDays
+        fundingAccount
+        fundingTiming
+        scheduledFundingRunTime
+        maturityAccount
+        splitExports
+        calculateFeePreTax
+        collectContactInfo
+        subcontractsEligibleDefault
+        allowInvoicesWithRetention
+        allowRetentionOnlyDraws
+        allowFinalInvoices
+        fundingCutoffBaseDate
+        fundingCutoffAfterBaseDate
+        notificationDatePriorToBaseDate
+        subcontractorCutoffExtension
+        enrollmentText
+        projectLevelDefaultDaysEarly
+        programType
+        programDiscountType
+        defaultProgramRate
+        defaultPaymentTermDuration
+        defaultBufferDays
+        businessCalendarName
+    }
+}

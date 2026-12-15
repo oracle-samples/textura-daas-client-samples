@@ -1,0 +1,31 @@
+query{
+    lienWaiver(organizationID:0000, offset: 0, next:100, isDeleted:false){
+        id
+        noticeDate
+        noticeAmount
+        finalWaiverDate
+        isIncludedInDraw
+        lienWaiverAmount
+        isClwRequested
+        clwVersion
+        clwComment
+        isClwAlert
+        clwStatus
+        clwComplianceCode
+        isUclwRequested
+        uclwVersion
+        uclwComment
+        isUclwAlert
+        uclwStatus
+        uclwComplianceCode
+        uclwReleaseDate
+        isJointCheck
+        subTierCurrentPayment
+        dateCreated
+        dateModified
+        isDeleted
+        contract{id}
+        draw{id}
+        manualContract{id}
+    }
+}

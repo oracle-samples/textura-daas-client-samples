@@ -1,0 +1,29 @@
+query SupplierTrackingSelectedValue {
+    supplierTrackingSelectedValue(
+        organizationID: 0000
+        offset: 0
+        next: 1000
+        isDeleted: false
+    ) {
+        id
+        assignedValue
+        commitmentAsPercent
+        totalCommitment
+        dateModified
+        isDeleted
+        program {
+            id
+        }
+        contract {
+            id
+        }
+        manualContract {
+            id
+        }
+        commitments {
+            id
+            supplierTrackingValue
+            commitmentValue
+        }
+    }
+}

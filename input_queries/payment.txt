@@ -1,0 +1,59 @@
+query Payment {
+    payment(organizationID: 0000, offset: 0, next: 200, isDeleted: false) {
+        id
+        paymentAmount
+        paymentMethod
+        paymentStatus
+        checkNumber
+        paidDate
+        tax
+        remainingAmount
+        invoicePaidToDate
+        disbursementDateTime
+        isDeleted
+        bankUploadDateTime
+        settlementDate
+        tpaFunderReferenceID
+        tpaMaturityDate
+        tpaEffectiveDate
+        tpaTransmissionDate
+        tpaSubFeeAmount
+        tpaFundingAccount
+        tpaMaturityAccount
+        discount
+        exportDate
+        dateModified
+        payToOrganization {
+            texturaCustomerNumber
+        }
+        payFromOrganization {
+            texturaCustomerNumber
+        }
+        project {
+            id
+        }
+        contract {
+            id
+        }
+        draw {
+            id
+        }
+        invoice {
+            id
+        }
+        disburserName {
+            firstName
+            lastName
+        }
+        splitCheckPayments {
+            id
+            paymentAmount
+            paymentMethod
+            paymentStatus
+            checkNumber
+            paidDate
+            tax
+            dateModified
+        }
+    }
+}

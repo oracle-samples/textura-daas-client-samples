@@ -1,0 +1,86 @@
+query Invoice {
+    invoice(organizationID: 0000, offset: 0, next: 10, isDeleted: false) {
+        id
+        invoiceNumber
+        systemGeneratedInvoiceNumber
+        selfWorkThisPeriod
+        subcontractedWorkThisPeriod
+        selfMaterialStoredThisPeriod
+        subcontractedMaterialStoredThisPeriod
+        selfBilledAmountThisPeriod
+        subcontractedBilledAmountThisPeriod
+        selfRetentionAmountThisPeriod
+        subcontractedRetentionAmountThisPeriod
+        selfRetentionReleasedThisPeriod
+        subcontractedRetentionReleasedThisPeriod
+        taxAmount
+        submitDate
+        approvedDate
+        authorizedDate
+        invoiceStatus
+        netPaymentDue
+        netInvoiceAmount
+        paymentDueDate
+        hoursWorked
+        discount
+        discountExpirationDate
+        isDeleted
+        exportDate
+        rejectionExportDate
+        exportJobID
+        rejectionExportJobID
+        dateModified
+        draw {
+            id
+            number
+        }
+        contract {
+            id
+            contractNumber
+        }
+        invoiceLines(offset: 0, next: 100) {
+            id
+            selfWorkThisPeriod
+            selfMaterialStoredThisPeriod
+            selfRetentionAmountThisPeriod
+            selfRetentionReleasedThisPeriod
+            subcontractedWorkThisPeriod
+            subcontractedMaterialStoredThisPeriod
+            subcontractedRetentionAmountThisPeriod
+            subcontractedRetentionReleasedThisPeriod
+            parentPhaseCode
+            parentPhaseCodeDescription
+            phaseCode
+            phaseCodeDescription
+            parentInvoiceCode
+            parentInvoiceCodeDescription
+            invoiceCode
+            invoiceCodeDescription
+            parentBreakoutCode
+            parentBreakoutCodeDescription
+            breakoutCode
+            breakoutCodeDescription
+            parentHandlingCode
+            parentHandlingCodeDescription
+            handlingCode
+            handlingCodeDescription
+            unitPrice
+            unitOfMeasure
+            selfQtyThisPeriod
+            subcontractedQtyThisPeriod
+            selfMaterialQtyThisPeriod
+            subcontractedMaterialQtyThisPeriod
+            taxCode
+            taxRate
+            selfTaxAmountThisPeriod
+            subcontractedTaxAmountThisPeriod
+            contractSumToDate
+            billedPreviously
+            percentageComplete
+            balanceRemaining
+            retentionAmountToDate
+            retentionPreviouslyReleased
+        }
+    }
+}
+

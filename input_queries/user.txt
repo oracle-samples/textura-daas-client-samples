@@ -1,0 +1,51 @@
+query User {
+    user(organizationID: 0000, offset: 0, next: 5000) {
+        id
+        firstName
+        middleName
+        lastName
+        role
+        jobTitle
+        email
+        phone
+        altPhone
+        mobilePhone
+        fax
+        address1
+        address2
+        city
+        stateProvince
+        postalCode
+        notaryStateProvince
+        notaryCounty
+        notaryMunicipality
+        notaryCertificateNumber
+        notaryExpiration
+        notarySeal
+        isActive
+        complianceManager
+        signer
+        invoiceApprover
+        disburser
+        enterpriseDisburser
+        ownerFundingManager
+        classifiedAttachmentsManager
+        tpaManager
+        projectCreator
+        projectManager
+        interfacesManager
+        allProjectsViewer
+        notary
+        corporateSupplierTracking
+        lastLoginDate
+        autoDeactivationExempt
+        dateCreated
+        dateModified
+        docWriterPublisher
+        docWriterViewOnly
+        docWriterEditor
+        authorizer
+        enterpriseAuthorizer
+    }
+}
+

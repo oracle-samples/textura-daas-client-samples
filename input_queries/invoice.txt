@@ -1,0 +1,41 @@
+query Invoice {
+    invoice(organizationID: 0000, offset: 0, next: 5000, isDeleted: false) {
+        id
+        invoiceNumber
+        systemGeneratedInvoiceNumber
+        selfWorkThisPeriod
+        subcontractedWorkThisPeriod
+        selfMaterialStoredThisPeriod
+        subcontractedMaterialStoredThisPeriod
+        selfBilledAmountThisPeriod
+        subcontractedBilledAmountThisPeriod
+        selfRetentionAmountThisPeriod
+        subcontractedRetentionAmountThisPeriod
+        selfRetentionReleasedThisPeriod
+        subcontractedRetentionReleasedThisPeriod
+        taxAmount
+        submitDate
+        approvedDate
+        authorizedDate
+        invoiceStatus
+        netPaymentDue
+        netInvoiceAmount
+        paymentDueDate
+        hoursWorked
+        discount
+        discountExpirationDate
+        isDeleted
+        exportDate
+        rejectionExportDate
+        exportJobID
+        rejectionExportJobID
+        dateModified
+        draw {
+            id
+        }
+        contract {
+            id
+        }
+    }
+}
+

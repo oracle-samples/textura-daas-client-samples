@@ -1,0 +1,24 @@
+query Organization {
+    organization(organizationID: 0000, offset: 0, next: 10000) {
+        texturaCustomerNumber
+        address1
+        address2
+        city
+        countryCode
+        county
+        taxID
+        name
+        phone
+        altPhone
+        stateProvince
+        postalCode
+        vendorID
+        dateModified
+        ethnicity
+        selfReportedDiversityValues
+        primaryContact {
+            firstName
+            lastName
+        }
+    }
+}
