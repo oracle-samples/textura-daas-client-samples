@@ -1,0 +1,20 @@
+query SupplierTrackingProgramValue {
+    supplierTrackingProgramValue(
+        organizationID: 0000
+        offset: 0
+        next: 1000
+        isDeleted: false
+    ) {
+        id
+        supplierTrackingValue
+        goal
+        priority
+        documentationRequired
+        dateCreated
+        dateModified
+        isDeleted
+        program {
+            id
+        }
+    }
+}

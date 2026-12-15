@@ -1,0 +1,35 @@
+query ProjectUserRole {
+    projectUserRole(organizationID: 0000, offset: 0, next: 1000) {
+        id
+        projectManager
+        complianceManager
+        invoiceApprover
+        parallelApprover
+        signer
+        authorizer
+        ownerFundingManager
+        disburser
+        dateModified
+        isActive
+        email
+        project {
+            id
+        }
+        user {
+            id
+        }
+        additionalApprover {
+            additionalApproverGroupId
+            additionalApproverRuleName
+            additionalApproverRuleType
+            additionalApproverLevels
+            additionalApproverContracts
+        }
+        conditionalGroupApprover {
+            conditionalApproverGroupId
+            conditionalApproverGroupName
+            conditionalApproverLevels
+            conditionalApproverContracts
+        }
+    }
+}

@@ -1,0 +1,38 @@
+query BudgetLines {
+    budgetLines(organizationID: 0000, offset: 0, next: 5000, isDeleted: false) {
+        id
+        selfOriginalBudgetAmount
+        subcontractedOriginalBudgetAmount
+        selfPercentComplete
+        subcontractedPercentComplete
+        selfBilledToDate
+        subcontractedBilledToDate
+        selfRetentionAmountToDate
+        subcontractedRetentionAmountToDate
+        selfRetentionReleasedToDate
+        subcontractedRetentionReleasedToDate
+        selfBalanceRemaining
+        subcontractedBalanceRemaining
+        selfBudgetQty
+        subcontractedBudgetQty
+        selfQtyBilledToDate
+        subcontractedQtyBilledToDate
+        selfContractSumToDate
+        subcontractedContractSumToDate
+        selfChangeOrderAmount
+        subcontractedChangeOrderAmount
+        parentAccountCode
+        accountCode
+        parentCategoryCode
+        categoryCode
+        parentSubJob
+        subJob
+        parentSubcontractItemNumber
+        subcontractItemNumber
+        dateModified
+        isDeleted
+        contract {
+            id
+        }
+    }
+}

@@ -1,0 +1,26 @@
+query PaymentHold {
+    paymentHold(organizationID: 0000, offset: 0, next: 100, isDeleted: false) {
+        id
+        name
+        datePlaced
+        dateReleased
+        placeMethod
+        reasonPlaced
+        reasonReleased
+        releaseMethod
+        isDeleted
+        dateModified
+        releasedBy {
+            firstName
+            lastName
+        }
+        placedBy {
+            firstName
+            lastName
+        }
+        invoice {
+            id
+        }
+    }
+}
+

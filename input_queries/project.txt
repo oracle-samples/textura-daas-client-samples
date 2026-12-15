@@ -1,0 +1,39 @@
+query Project {
+    project(organizationID: 0000, offset: 0, next: 5000, isDeleted: false) {
+        id
+        address1
+        address2
+        city
+        county
+        postalCode
+        countryCode
+        name
+        projectNumber
+        isActive
+        currentEstimatedCompletionDate
+        currentEstimatedStartDate
+        originalEstimatedCompletionDate
+        originalEstimatedStartDate
+        projectType
+        siteName
+        stateProvince
+        currency
+        dateCreated
+        dateModified
+        segmentID
+        segmentDescription
+        isDeleted
+        tpaProgram {
+            id
+        }
+        ownerContract {
+            id
+        }
+        generalContractor {
+            texturaCustomerNumber
+        }
+        owner {
+            texturaCustomerNumber
+        }
+    }
+}
