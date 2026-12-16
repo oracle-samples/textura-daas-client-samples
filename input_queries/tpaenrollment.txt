@@ -1,0 +1,29 @@
+query TpaEnrollment {
+    tpaEnrollment(organizationID: 0000, offset: 0, next: 1000) {
+        id
+        overrideRate
+        enrollmentStatus
+        declineReason
+        enrollmentDate
+        dateModified
+        programName {
+            id
+            name
+        }
+        vendorAgreedToBy {
+            firstName
+            lastName
+        }
+        gcUpdatedBy {
+            firstName
+            lastName
+        }
+        vendorOrganization {
+            texturaCustomerNumber
+        }
+        enrollmentActionPerformedBy {
+            firstName
+            lastName
+        }
+    }
+}
