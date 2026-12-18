@@ -1,0 +1,55 @@
+query Disbursable {
+    disbursable(organizationID: 0000, offset: 0, next: 1000) {
+        id
+        segmentID
+        dateAuthorized
+        disbursedPreviously
+        discountAmount
+        discountTaxAmount
+        fundingBankAccount
+        fundingCutOffDate
+        invoiceSubmitted
+        netInvoiceAmount
+        ownerFundingAmount
+        ownerFundingComment
+        ownerFundingDate
+        paidAmount
+        paymentAmount
+        paymentAmountRemaining
+        paymentDueDate
+        paymentMethod
+        paymentTaxAmount
+        taxAmount
+        authorizer {
+            firstName
+            lastName
+        }
+        contract {
+            id
+        }
+        draw {
+            id
+        }
+        invoice {
+            id
+        }
+        parentOrganization {
+            texturaCustomerNumber
+        }
+        payFromOrganization {
+            texturaCustomerNumber
+        }
+        payToOrganization {
+            texturaCustomerNumber
+        }
+        primaryOrganization {
+            texturaCustomerNumber
+        }
+        primeSubcontract {
+            id
+        }
+        project {
+            id
+        }
+    }
+}

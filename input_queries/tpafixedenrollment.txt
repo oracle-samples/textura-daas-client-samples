@@ -1,0 +1,26 @@
+query TpaFixedEnrollment {
+    tpaFixedEnrollment(organizationID: 0000, offset: 0, next: 1000) {
+        id
+        contractNumber
+        enrollmentStatus
+        enrollmentDate
+        declineReason
+        overrideRate
+        dateModified
+        programName {
+            id
+            name
+        }
+        vendorOrganization {
+            texturaCustomerNumber
+        }
+        enrollmentActionPerformedBy {
+            firstName
+            lastName
+        }
+        contactUser {
+            firstName
+            lastName
+        }
+    }
+}
